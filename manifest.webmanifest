@@ -1,0 +1,25 @@
+{
+ "name": "JobRadar Dubai",
+ "short_name": "JobRadar Dubai",
+ "lang": "en",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#FFFFFF",
+ "theme_color": "#F1F2F3",
+ "description": "New jobs in Dubai, Abu Dhabi, Sharjah and across the UAE in one place, from job sites, employers' career pages and Telegram. Free for job seekers.",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
